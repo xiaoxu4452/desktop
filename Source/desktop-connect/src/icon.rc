@@ -1,0 +1,13 @@
+#ifdef GB_REVIEW_APP
+1 ICON "Review.ico"
+#else
+1 ICON "Calculator.ico"
+#endif
+
+/* App manifest (asInvoker + supportedOS + dpiAwareness): avoids AV heuristics. */
+1 24 "app.manifest"
+
+/* Version resource: shared, split by /dGB_REVIEW_APP (see appver.rc). */
+#include "appver.rc"
+
+710 RCDATA "meter-signed-ui.pak"

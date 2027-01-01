@@ -1,0 +1,9 @@
+﻿Meter Gomoku - 免费软件声明 / Free Software Notice
+
+本软件为免费软件，不可用于个人贩卖，以谋取盈利。
+
+This software is free software. It may not be sold by individuals for personal profit.
+
+本软件按“现状”提供，不作任何明示或暗示的担保。您可以自由使用、复制与分享本软件，但不得将其用于商业销售或任何以盈利为目的的贩卖行为。
+
+This software is provided "as is", without warranty of any kind. You may use, copy and share it freely, but you may not sell it or otherwise distribute it for profit.

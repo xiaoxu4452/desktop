@@ -1,0 +1,6 @@
+/* GomokuVision.exe resource script: application manifest + version information.
+   Re-run desktop-vision/_build_vision.ps1 after editing this file. */
+
+1 24 "app.manifest"
+
+#include "appver.rc"

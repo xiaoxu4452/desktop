@@ -1,0 +1,60 @@
+# Build outputs
+.host-build/
+release/
+Meter gomoku/
+dist/
+build/
+desktop-vision/build/
+*.exe
+*.dll
+*.obj
+*.o
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib.tmp
+*.pak
+*.zip
+*.7z
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Node artifacts
+node_modules/
+npm-debug.log*
+
+# Local secrets and developer credentials
+Source/tools/ui-key.json
+Source/tools/shell-secret.json
+*.pem
+*.key
+*.pfx
+*.p12
+ui-key.json
+shell-secret.json
+
+# Runtime reports, logs, and temporary data
+results/
+*.log
+cont_analysis_bench.json
+stress_data_report.json
+desktop-vision/data/*.npz
+desktop-vision/out_aug/
+desktop-vision/test/samples/
+*.tmp
+*.bak
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

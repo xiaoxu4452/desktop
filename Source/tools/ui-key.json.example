@@ -1,0 +1,4 @@
+{
+  "_comment": "Copy to ui-key.json and replace key with a private 32-character value. Do not commit the real key.",
+  "key": "0123456789abcdef0123456789abcdef"
+}
